@@ -64,37 +64,37 @@ flowchart LR
 ---
 
 ### 2. [Remote Trackpad & Gamepad Pro](https://github.com/AgrShubham/Remote-trackpad-app) — Sub-Millisecond Wireless Peripheral
-> *Driverless UDP peripheral ecosystem turning an Android phone into a precision PC trackpad, 3-layout console gamepad & mechanical keyboard.*
+> *Driverless UDP peripheral ecosystem turning an Android phone into a matte monochrome trackpad, Gboard-ergonomic PC keyboard, 3-layout console gamepad, studio media deck & HD webcam / screen mirror.*
 
 [![Repository](https://img.shields.io/badge/GitHub-Remote--trackpad--app-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app)
-[![Windows Server](https://img.shields.io/badge/Windows_Server-v1.0.0_EXE-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app/releases/download/v1.0.0/RemoteMouseServer.exe)
-[![Android App](https://img.shields.io/badge/Android_App-v1.0.0_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app/releases/download/v1.0.0/app-release.apk)
+[![Windows Server](https://img.shields.io/badge/Windows_Server-v2.0.0_EXE-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app/releases/download/v2.0.0/RemoteMouseServer.exe)
+[![Android App](https://img.shields.io/badge/Android_App-v2.0.0_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app/releases/download/v2.0.0/app-release.apk)
 ![UDP Latency](https://img.shields.io/badge/UDP_Latency-%3C1ms-10b981?style=flat-square)
 ![Win32](https://img.shields.io/badge/OS_API-Win32_SendInput-0284c7?style=flat-square)
 
 <table>
   <tr>
     <td align="center" width="25%">
-      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/trackpad_preview.jpeg" width="100%" alt="Precision Glass Trackpad" /></a><br/>
+      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/store_screenshots/02_trackpad.png" width="100%" alt="Precision Trackpad" /></a><br/>
       <b>Precision Trackpad</b><br/><sub>0.1px deadband &amp; ballistics</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/gamepad_arc_preview.jpeg" width="100%" alt="Arc Console Gamepad" /></a><br/>
+      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/store_screenshots/03_gamepad.png" width="100%" alt="Landscape Console Gamepad" /></a><br/>
       <b>Console Gamepad</b><br/><sub>Arc, Xbox &amp; PlayStation layouts</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/keyboard_landscape_preview.jpeg" width="100%" alt="Mechanical Keyboard" /></a><br/>
-      <b>Mechanical Keyboard</b><br/><sub>3D bevel keycaps &amp; LED states</sub>
+      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/store_screenshots/05_keyboard.png" width="100%" alt="Gboard-Ergonomic Keyboard" /></a><br/>
+      <b>Gboard PC Keyboard</b><br/><sub>5-row layout &amp; mini-trackpad</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/media_remote_preview.jpeg" width="100%" alt="Hifi Media Remote" /></a><br/>
-      <b>Hifi Media Deck</b><br/><sub>Touch scrubber &amp; video controls</sub>
+      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/store_screenshots/04_media.png" width="100%" alt="Studio Media Deck" /></a><br/>
+      <b>Studio Media Deck</b><br/><sub>Monochrome scrubber &amp; seek</sub>
     </td>
   </tr>
 </table>
 
 - **Sub-Millisecond UDP Pipeline:** Streams cursor vectors via **Port 5002** UDP datagrams directly into Windows `user32.dll` `SendInput` (`<1ms` execution), eliminating TCP head-of-line blocking alongside **Port 5001** Wi-Fi radar auto-discovery.
-- **Kinetic Ballistics & Driverless Daemon:** Smooth velocity curve `v_smooth = v_raw * (1.0 + min(2.5, v_raw * 0.6))` with `0.1px` deadband filtering, running inside a 27.5MB standalone Windows tray server with zero kernel drivers (`Python 3.11 • React Native • TypeScript • Win32 API`).
+- **Kinetic Ballistics & Driverless Daemon:** Smooth velocity curve `v_smooth = v_raw * (1.0 + min(2.5, v_raw * 0.6))` with `0.1px` deadband filtering, matte monochrome `v2.0.0` mobile/Windows tray UI, and `Show on PC` screen mirroring + `16:9` Virtual Webcam (`Python 3.11 • React Native • TypeScript • Win32 API`).
 
 ---
 
