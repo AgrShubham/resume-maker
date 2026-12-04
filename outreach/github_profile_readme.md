@@ -41,28 +41,7 @@
 
 ## 🛠️ Featured Projects
 
-### 1. [KioskDrop Enterprise](https://kioskdrop-enterprise.vercel.app/) — Smart-Locker ITAM & Mobile Platform
-> *Corporate AV smart-locker SaaS & Android companion built with **Next.js 14**, **Expo SDK 58**, **Prisma**, and **SSE**.*
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-2ea44f?style=flat-square&logo=vercel&logoColor=white)](https://kioskdrop-enterprise.vercel.app/)
-[![Web & API](https://img.shields.io/badge/Web_%26_API-kioskdrop--enterprise-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/kioskdrop-enterprise)
-[![Mobile App](https://img.shields.io/badge/Mobile_App-kioskdrop--mobile-0284c7?style=flat-square&logo=expo&logoColor=white)](https://github.com/AgrShubham/kioskdrop-mobile)
-[![Android APK](https://img.shields.io/badge/Android_APK-v1.0.0-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/AgrShubham/kioskdrop-mobile/releases/download/v1.0.0/kioskdrop-enterprise.apk)
-![Tests](https://img.shields.io/badge/Tests-39_Vitest_%2B_24_Jest-10b981?style=flat-square)
-
-```mermaid
-flowchart LR
-    A["📱 Expo App / QR"] -->|"Atomic Lock + SSE"| B["⚙️ Next.js 14 API"]
-    B -->|"HMAC PIN &amp; BadUSB Guard"| C["🔐 12-Bay Smart Locker"]
-    B -->|"CustodyLog &amp; Customs FinOps"| D["📊 Admin Dashboard"]
-```
-
-- **Race-Safe & Real-Time:** Atomic locker reservations (verified under a 20-worker race test) with live SSE status sync across web and Android.
-- **Zero-Trust Security & FinOps:** Timing-safe HMAC PINs, BadUSB quarantine, SHA-256 `CustodyLog` audit trail, and integer-paise Indian Customs duty calculation (**39 Vitest + 24 Jest** tests passing).
-
----
-
-### 2. [Remote Trackpad & Gamepad Pro](https://github.com/AgrShubham/Remote-trackpad-app) — Wireless PC Controller
+### 1. [Remote Trackpad & Gamepad Pro](https://github.com/AgrShubham/Remote-trackpad-app) — Wireless PC Controller
 > *Turns an Android phone into a low-latency PC trackpad, Gboard keyboard, 3-layout gamepad, media deck & wireless webcam.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Remote--trackpad--app-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app)
@@ -93,6 +72,27 @@ flowchart LR
 
 - **Sub-Millisecond UDP Control:** Streams cursor & thumbstick input over UDP (`port 5002`) directly to Win32 `SendInput` (`<1ms` LAN latency) with Wi-Fi auto-discovery (`port 5001`).
 - **Matte Monochrome v2.0.0 Suite:** Includes `Show on PC` screen mirroring + `16:9` Virtual Webcam, Gboard-style keyboard, and a standalone Windows tray server (`Python • React Native • TypeScript`).
+
+---
+
+### 2. [KioskDrop Enterprise](https://kioskdrop-enterprise.vercel.app/) — Smart-Locker ITAM & Mobile Platform
+> *Corporate AV smart-locker SaaS & Android companion built with **Next.js 14**, **Expo SDK 58**, **Prisma**, and **SSE**.*
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-2ea44f?style=flat-square&logo=vercel&logoColor=white)](https://kioskdrop-enterprise.vercel.app/)
+[![Web & API](https://img.shields.io/badge/Web_%26_API-kioskdrop--enterprise-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/kioskdrop-enterprise)
+[![Mobile App](https://img.shields.io/badge/Mobile_App-kioskdrop--mobile-0284c7?style=flat-square&logo=expo&logoColor=white)](https://github.com/AgrShubham/kioskdrop-mobile)
+[![Android APK](https://img.shields.io/badge/Android_APK-v1.0.0-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/AgrShubham/kioskdrop-mobile/releases/download/v1.0.0/kioskdrop-enterprise.apk)
+![Tests](https://img.shields.io/badge/Tests-39_Vitest_%2B_24_Jest-10b981?style=flat-square)
+
+```mermaid
+flowchart LR
+    A["📱 Expo App / QR"] -->|"Atomic Lock + SSE"| B["⚙️ Next.js 14 API"]
+    B -->|"HMAC PIN &amp; BadUSB Guard"| C["🔐 12-Bay Smart Locker"]
+    B -->|"CustodyLog &amp; Customs FinOps"| D["📊 Admin Dashboard"]
+```
+
+- **Race-Safe & Real-Time:** Atomic locker reservations (verified under a 20-worker race test) with live SSE status sync across web and Android.
+- **Zero-Trust Security & FinOps:** Timing-safe HMAC PINs, BadUSB quarantine, SHA-256 `CustodyLog` audit trail, and integer-paise Indian Customs duty calculation (**39 Vitest + 24 Jest** tests passing).
 
 ---
 
