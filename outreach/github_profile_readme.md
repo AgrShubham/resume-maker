@@ -102,23 +102,6 @@ flowchart LR
 [![Live Site](https://img.shields.io/badge/Live_Site-shree--mewa.vercel.app-2ea44f?style=flat-square&logo=vercel&logoColor=white)](https://shree-mewa.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-ShreeMewa-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/ShreeMewa)
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://shree-mewa.vercel.app"><img src="https://raw.githubusercontent.com/AgrShubham/ShreeMewa/main/public/assets/gifting/royal-wooden-chest.jpg" width="100%" alt="Royal Keepsake Chest" /></a><br/>
-      <b>Royal Keepsake Chest</b>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://shree-mewa.vercel.app"><img src="https://raw.githubusercontent.com/AgrShubham/ShreeMewa/main/public/assets/gifting/imperial-velvet-box.jpg" width="100%" alt="Imperial Velvet Suite" /></a><br/>
-      <b>Imperial Velvet Suite</b>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://shree-mewa.vercel.app"><img src="https://raw.githubusercontent.com/AgrShubham/ShreeMewa/main/public/assets/gifting/trousseau-hamper.jpg" width="100%" alt="Shubh Vivah Hamper" /></a><br/>
-      <b>Shubh Vivah Hamper</b>
-    </td>
-  </tr>
-</table>
-
 - **WhatsApp Concierge Checkout:** Replaced high-ticket (`₹25,000+`) cart drop-off with pre-filled WhatsApp order links, offline `@media print` lookbook exports, and `React.lazy` code splitting.
 
 ---
