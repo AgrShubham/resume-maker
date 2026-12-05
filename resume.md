@@ -61,6 +61,6 @@ Indore, India | +91 8825388041 | [shubhamagrawal.code@gmail.com](mailto:shubhama
 ## ACHIEVEMENTS & CERTIFICATIONS
 
 - 🏆 **2nd Position Winner:** Udaan 2024 CSI (Computer Society of India) National Project Exhibition.
-- 📜 **AWS Academy Graduate — Cloud Foundations:** AWS Core Compute (EC2), S3 Storage, IAM Security, VPC Architecture *(Credly ID: `1mNIxVxM`)*.
-- 📜 **AWS Academy Graduate — Machine Learning Foundations:** Pipeline design, Computer Vision, AWS SageMaker *(Credly ID: `olUPF91W`)*.
-- 📜 **React.js Essential Training:** LinkedIn Learning *(Component lifecycle, custom hooks, and virtual DOM reconciliation)*.
+- 📜 **AWS Academy Graduate — Cloud Foundations** ([Certificate](https://www.credly.com/go/1mNIxVxM)): AWS Core Compute (EC2), S3 Storage, IAM Security, VPC Architecture *(Credly ID: `1mNIxVxM`)*.
+- 📜 **AWS Academy Graduate — Machine Learning Foundations** ([Certificate](https://www.credly.com/go/olUPF91W)): Pipeline design, Computer Vision, AWS SageMaker *(Credly ID: `olUPF91W`)*.
+- 📜 **React.js Essential Training** ([Certificate](https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c)): LinkedIn Learning *(Component lifecycle, custom hooks, and virtual DOM reconciliation)*.
