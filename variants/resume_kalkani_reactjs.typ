@@ -150,6 +150,6 @@ Junior Frontend Developer with hands-on production experience building responsiv
 == Honors & Certifications
 
 - *2nd Position (Runner-up)*: Udaan 2024 CSI (Computer Society of India) National Project Exhibition
-- *React.js Essential Training* (LinkedIn Learning): Component lifecycle, custom hooks, state architecture, virtual DOM reconciliation
-- *AWS Academy Graduate — Cloud Foundations*: Core Compute (EC2), S3 Storage, IAM Security, VPC Architecture (Credly: `1mNIxVxM`)
-- *AWS Academy Graduate — Machine Learning Foundations*: ML Pipelines, Computer Vision, AWS SageMaker (Credly: `olUPF91W`)
+- *React.js Essential Training* — LinkedIn Learning (#link("https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c")[Certificate])
+- *AWS Academy Graduate — Cloud Foundations* (#link("https://www.credly.com/go/1mNIxVxM")[Certificate])
+- *AWS Academy Graduate — Machine Learning Foundations* (#link("https://www.credly.com/go/olUPF91W")[Certificate])

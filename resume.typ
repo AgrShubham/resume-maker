@@ -143,6 +143,6 @@
 == Honors & Certifications
 
 - *2nd Position (Runner-up)*: Udaan 2024 CSI (Computer Society of India) National Project Exhibition
-- *React.js Essential Training* (LinkedIn Learning): Component lifecycle, custom hooks, virtual DOM reconciliation
-- *AWS Academy Graduate — Cloud Foundations*: EC2 Compute, S3 Storage, IAM Security, VPC Architecture
-- *AWS Academy Graduate — Machine Learning Foundations*: Machine Learning Pipelines, Computer Vision, AWS SageMaker
+- *React.js Essential Training* — LinkedIn Learning (#link("https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c")[Certificate])
+- *AWS Academy Graduate — Cloud Foundations* (#link("https://www.credly.com/go/1mNIxVxM")[Certificate])
+- *AWS Academy Graduate — Machine Learning Foundations* (#link("https://www.credly.com/go/olUPF91W")[Certificate])

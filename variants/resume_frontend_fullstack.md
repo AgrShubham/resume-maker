@@ -52,6 +52,6 @@ Indore, India | +91 8825388041 | shubhamagrawal.code@gmail.com | linkedin.com/in
 
 ## ACHIEVEMENTS & CERTIFICATIONS
 - 🏆 2nd Position (Runner-up): Udaan 2024 CSI National Project Exhibition.
-- 📜 AWS Academy Graduate — Cloud Foundations: EC2, S3, IAM, VPC (Credly ID: 1mNIxVxM).
-- 📜 AWS Academy Graduate — Machine Learning Foundations: ML Pipelines, SageMaker (Credly ID: olUPF91W).
-- 📜 React.js Essential Training: LinkedIn Learning (Component lifecycle, state management, virtual DOM).
+- 📜 AWS Academy Graduate — Cloud Foundations ([Certificate](https://www.credly.com/go/1mNIxVxM))
+- 📜 AWS Academy Graduate — Machine Learning Foundations ([Certificate](https://www.credly.com/go/olUPF91W))
+- 📜 React.js Essential Training — LinkedIn Learning ([Certificate](https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c))

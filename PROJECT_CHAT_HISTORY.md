@@ -52,6 +52,7 @@
 35. [Turn 35: Global Enterprise GitHub Repository Principles Playbook](#turn-35-global-enterprise-github-repository-principles-playbook)
 36. [Turn 36: Remote Trackpad Pro OSS Governance, Templates & CI Rollout](#turn-36-remote-trackpad-pro-oss-governance-templates--ci-rollout)
 37. [Turn 37: Master Resume v2.0.0 Sync & Multi-Repo Push](#turn-37-master-resume-v200-sync--multi-repo-push)
+38. [Turn 38: Streamlined Certifications & Verified Links Across All Resumes](#turn-38-streamlined-certifications--verified-links-across-all-resumes)
 
 ---
 
@@ -1586,6 +1587,22 @@ Sync master resumes for Remote Trackpad Pro `v2.0.0` and push `Shubham-Resume` t
 #### 💡 Engineering Decisions & Deliverables
 - Updated Remote Trackpad & Gamepad Pro bullets across all 4 master resume formats (`resume.tex`, `resume.typ`, `resume.md`, `resume_data.json`) to highlight the `v2.0.0` Gboard-ergonomic keyboard, `MediaProjection` screen mirroring (`540p–1080p`), CameraX `16:9` Virtual Webcam (`pyvirtualcam`), and matte monochrome non-reflowing Move/Resize HUD while preserving the strict 1-page layout budget.
 - Pushed `Shubham-Resume` `main` to `AgrShubham/resume-maker`.
+
+---
+
+### <a id="turn-38-streamlined-certifications--verified-links-across-all-resumes"></a>Turn 38: Streamlined Certifications & Verified Links Across All Resumes
+
+**Timestamp:** `2026-12-06T02:02:03+05:30`  
+**Commit:** *Pending commit & push*
+
+#### 👤 User Request
+Add verified certificate links to Achievements & Certifications, remove redundant sub-topic/ID clutter, and apply across all resume files.
+
+#### 🛠️ Key Tool Operations & Artifacts
+- **Files Modified (14):** `resume.md`, `resume.tex`, `resume.typ`, `resume_data.json`, `variants/resume_frontend_fullstack.{md,tex}`, `variants/resume_sde_systems.{md,tex}`, `variants/resume_heizen_ase.{md,tex,typ}`, `variants/resume_kalkani_reactjs.{md,tex,typ}`, `PROJECT_CHAT_HISTORY.md`.
+
+#### 💡 Engineering Decisions & Deliverables
+- Added verified Credly (`1mNIxVxM`, `olUPF91W`) and LinkedIn Learning (`Adr69Q9vQcdM1iv-WezQ_t6Jqg4c`, retrieved from `AgrShubham/shubham-agrawal-portfolio`) certificate links across all `.md`, `.tex`, `.typ`, and `.json` resume files, removing redundant sub-topic descriptions and raw ID text.
 
 ---
 
