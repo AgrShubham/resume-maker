@@ -50,6 +50,7 @@
 33. [Turn 33: Remote Trackpad Pro v2.0.0 App README & Profile Sync](#turn-33-remote-trackpad-pro-v200-app-readme--profile-sync)
 34. [Turn 34: Remote Trackpad Pro Engineering Principles Dossier](#turn-34-remote-trackpad-pro-engineering-principles-dossier)
 35. [Turn 35: Global Enterprise GitHub Repository Principles Playbook](#turn-35-global-enterprise-github-repository-principles-playbook)
+36. [Turn 36: Remote Trackpad Pro OSS Governance, Templates & CI Rollout](#turn-36-remote-trackpad-pro-oss-governance-templates--ci-rollout)
 
 ---
 
@@ -1549,6 +1550,24 @@ Create a file containing all global best-practice principles of a good enterpris
 #### 💡 Engineering Decisions & Deliverables
 - Authored a universal 8-pillar enterprise GitHub repository standard covering: Repository Structure & Hygiene, Documentation & Spec-Driven Engineering, Codebase Architecture & Modularity, UI/UX & Design System Discipline, Security/Privacy/Data Integrity, Reliability/Performance/Concurrency, Testing & Quality Gates, and Git Workflow/CI-CD/Release Engineering.
 - Audited against GitHub Community Standards, OpenSSF Best Practices, and 4 OSS benchmark repos (`localsend/localsend`, `syncthing/syncthing`, `cli/cli`, `microsoft/PowerToys`), then upgraded with `CODE_OF_CONDUCT.md`, `SUPPORT.md`, `NOTICE.md`, `.github/` templates (`ISSUE_TEMPLATE/`, `PULL_REQUEST_TEMPLATE.md`, `CODEOWNERS`, `dependabot.yml`), `AGENTS.md`, `CodeQL`/SAST, Secret Scanning, pinned Action SHAs, `CODE_SIGNING.md`, and SHA-256 release checksums.
+
+---
+
+### <a id="turn-36-remote-trackpad-pro-oss-governance-templates--ci-rollout"></a>Turn 36: Remote Trackpad Pro OSS Governance, Templates & CI Rollout
+
+**Timestamp:** `2026-12-05T22:55:12+05:30`  
+**Commit:** `AgrShubham/Remote-trackpad-app` `ada5427`
+
+#### 👤 User Request
+Apply the OSS/Enterprise repository checklist to `AgrShubham/Remote-trackpad-app`.
+
+#### 🛠️ Key Tool Operations & Artifacts
+- **Remote Repository Updated:** `AgrShubham/Remote-trackpad-app` (`ada5427`)
+- **Files Added (11):** `AGENTS.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `.github/CODEOWNERS`, `.github/dependabot.yml`, `.github/PULL_REQUEST_TEMPLATE.md`, `.github/ISSUE_TEMPLATE/{bug_report.yml,feature_request.yml,config.yml}`, `.github/workflows/ci.yml`.
+
+#### 💡 Engineering Decisions & Deliverables
+- Added full GitHub Community Standards (`CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, Issue Forms, PR template, `CODEOWNERS`) and `AGENTS.md` pointing to `DESIGN_PRINCIPLES.md`.
+- Configured weekly `dependabot.yml` updates (`npm` for `/mobile`, `pip` for `/server`, `github-actions` for `/`) and least-privilege (`contents: read`), SHA-pinned GitHub Actions CI (`mobile-typecheck` + `server-syntax-check`).
 
 ---
 
