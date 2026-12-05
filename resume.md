@@ -38,10 +38,10 @@ Indore, India | +91 8825388041 | [shubhamagrawal.code@gmail.com](mailto:shubhama
 
 ### **Remote Trackpad & Gamepad Pro — Turn Smartphone into PC Trackpad & Gamepad** | [GitHub](https://github.com/AgrShubham/Remote-trackpad-app)
 *React Native, TypeScript, Python 3.11, UDP Sockets, Win32 SendInput, Android SDK* | **Sep 2024 – Present**
-- **Engineered an open-source wireless peripheral ecosystem** transforming Android devices into a glass trackpad, 3-mode console gamepad (Xbox/PS), and 80% mechanical keyboard for Windows 10/11 PCs.
+- **Engineered an open-source wireless peripheral ecosystem** transforming Android devices into a precision trackpad, 3-mode console gamepad (Arc/Xbox/PS), and Gboard-ergonomic PC keyboard for Windows 10/11 and Android TV.
 - **Eliminated TCP head-of-line blocking** by architecting a dual-channel networking model: custom **UDP datagram streaming over Port 5002** delivering cursor deltas directly into Win32 `user32.dll` APIs with **<1ms execution latency**.
-- **Engineered mathematical momentum ballistics** (`v_smooth = v_raw * (1.0 + min(2.5, v_raw * 0.6))`) with 0.1px deadband filtering, eliminating digitizer jitter while enabling single-pixel precision and fluid multi-monitor travel.
-- **Packaged a zero-dependency 27MB standalone Windows system tray executable** via PyInstaller, eliminating the need for unsigned third-party kernel drivers or admin elevation.
+- **Implemented real-time `MediaProjection` screen mirroring (540p–1080p) and CameraX HD phone webcam streaming** normalized to 16:9 via `pyvirtualcam` for native OBS, Zoom, and Teams integration.
+- **Packaged a zero-dependency standalone Windows system tray executable** via PyInstaller with silent boot support, eliminating unsigned third-party kernel drivers or admin elevation.
 
 ### **Shree Mewa — Commercial Boutique & Gifting E-Commerce Store** | [GitHub](https://github.com/AgrShubham/ShreeMewa)
 *React 19, TypeScript 5.8, Tailwind CSS v4, Vite 6, Web Share API, Schema.org SEO* | **Jan 2025 – Present**

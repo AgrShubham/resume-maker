@@ -106,10 +106,10 @@
   tech-used: "React Native | TypeScript | Python 3.11 | Android SDK | UDP Sockets | Win32 API",
   url: "github.com/AgrShubham/Remote-trackpad-app",
 )
-- Engineered an open-source wireless peripheral ecosystem transforming Android devices into a glass trackpad, 3-mode gamepad (Xbox/PS), and keyboard for Windows PCs.
+- Engineered an open-source wireless peripheral ecosystem transforming Android devices into a precision trackpad, 3-mode gamepad (Arc/Xbox/PS), and Gboard-ergonomic keyboard for Windows PCs and Android TV.
 - Eliminated TCP head-of-line blocking by architecting a custom UDP datagram streaming pipeline over Port 5002 with *under 1ms execution latency* into Win32 APIs.
-- Engineered mathematical velocity ballistics with 0.1px deadband filtering, eliminating touchscreen digitizer jitter while enabling single-pixel precision.
-- Architected configurable UI layouts with real-time deadband tuning (5%--30%), sensitivity controls (0.5x--2.5x), and tactile haptic vibration modulation.
+- Implemented real-time MediaProjection screen mirroring (540p--1080p) and CameraX HD webcam streaming normalized to 16:9 via pyvirtualcam for native OBS, Zoom, and Teams support.
+- Architected a matte monochrome UI with a non-reflowing Move/Resize HUD (0.65x--1.50x), deadband tuning (5%--30%), and independent mouse/keyboard audio-haptic feedback.
 
 #project(
   name: "Remote Trackpad Web — Turn Smartphone Browser into PC Mouse",
