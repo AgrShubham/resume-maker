@@ -1548,6 +1548,7 @@ Create a file containing all global best-practice principles of a good enterpris
 
 #### 💡 Engineering Decisions & Deliverables
 - Authored a universal 8-pillar enterprise GitHub repository standard covering: Repository Structure & Hygiene, Documentation & Spec-Driven Engineering, Codebase Architecture & Modularity, UI/UX & Design System Discipline, Security/Privacy/Data Integrity, Reliability/Performance/Concurrency, Testing & Quality Gates, and Git Workflow/CI-CD/Release Engineering.
+- Audited against GitHub Community Standards, OpenSSF Best Practices, and 4 OSS benchmark repos (`localsend/localsend`, `syncthing/syncthing`, `cli/cli`, `microsoft/PowerToys`), then upgraded with `CODE_OF_CONDUCT.md`, `SUPPORT.md`, `NOTICE.md`, `.github/` templates (`ISSUE_TEMPLATE/`, `PULL_REQUEST_TEMPLATE.md`, `CODEOWNERS`, `dependabot.yml`), `AGENTS.md`, `CodeQL`/SAST, Secret Scanning, pinned Action SHAs, `CODE_SIGNING.md`, and SHA-256 release checksums.
 
 ---
 

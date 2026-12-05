@@ -6,8 +6,9 @@
 
 ## 1. Repository Structure & Hygiene
 - **Predictable Top-Level Layout:** Organize multi-component systems into clear, self-contained directories (e.g., `apps/` or `mobile/`, `server/` or `api/`, `docs/`, `assets/`, `scripts/`), keeping root clutter minimal.
-- **Standard Governance & Legal Files:** Include `README.md`, `LICENSE`, `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, and `PRIVACY_POLICY.md` (when handling user/device data) at the repository root.
-- **Strict `.gitignore` & Clean History:** Never commit `node_modules/`, build artifacts (`dist/`, `build/`, `.next/`), local `.env` files, IDE caches, or debug keystores/credentials.
+- **Standard Governance & Legal Files:** Include `README.md`, `LICENSE`, `CHANGELOG.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SUPPORT.md`, `SECURITY.md`, `NOTICE.md` (third-party attributions), and `PRIVACY_POLICY.md` (when handling user/device data) at the repository root.
+- **`.github/` Community & Maintainer Infrastructure:** Configure `.github/ISSUE_TEMPLATE/` (bug report & feature request forms), `.github/PULL_REQUEST_TEMPLATE.md`, `.github/CODEOWNERS`, and `.github/dependabot.yml` to standardize contributions and review ownership.
+- **Strict `.gitignore` & Lockfile Hygiene:** Never commit `node_modules/`, build artifacts (`dist/`, `build/`, `.next/`), local `.env` files, IDE caches, or signing keystores—while always committing deterministic lockfiles (`package-lock.json`, `Cargo.lock`, `go.sum`, `pubspec.lock`).
 - **Asset Organization:** Store screenshots, diagrams, and release media in a dedicated `assets/` directory with consistent naming (e.g., `01_dashboard.png`, `02_trackpad.png`) rather than scattering binaries across source folders.
 
 ---
@@ -18,7 +19,7 @@
   - Real product screenshots or architecture diagrams (Mermaid flowcharts / sequence diagrams) instead of walls of text.
   - **Two-Track Quick Start:** *Option A* for end users (1-click binary / Docker / live URL) and *Option B* for developers (clone, install, run, build).
   - Reference tables for ports, environment variables, APIs, or feature comparisons.
-- **Living Architecture & Design Specs:** Maintain explicit specification files (such as `DESIGN_PRINCIPLES.md`, `ARCHITECTURE.md`, or `API_CONTRACTS.md`) so human contributors and AI coding agents follow the exact same visual, naming, and architectural rules.
+- **Living Architecture, Design & AI-Agent Specs:** Maintain explicit specification files (`DESIGN_PRINCIPLES.md`, `ARCHITECTURE.md`, `API_CONTRACTS.md`, and `AGENTS.md`) so human contributors, maintainers, and AI coding agents follow the exact same visual, naming, and architectural rules.
 - **Release Notes & Changelogs:** Maintain `CHANGELOG.md` and per-release notes (`RELEASE_NOTES_vX.Y.Z.md`) documenting breaking changes, migrations, and verified test counts.
 
 ---
@@ -40,7 +41,12 @@
 ---
 
 ## 5. Security, Privacy & Data Integrity
-- **Zero Secrets in Source:** Never hardcode API keys, tokens, passwords, or signing keys. Provide `.env.example` with dummy placeholders and load secrets strictly from environment variables or OS secure storage (`SecureStore`, Keychain, KMS).
+- **Zero Secrets & Secret Scanning:** Never hardcode API keys, tokens, passwords, or signing keys. Provide `.env.example` with dummy placeholders, load secrets strictly from environment variables or OS secure storage (`SecureStore`, Keychain, KMS), and enable **GitHub Secret Scanning** + push protection.
+- **Supply-Chain & CI/CD Hardening (OpenSSF Baseline):**
+  - Enable **Dependabot** (`.github/dependabot.yml`) and static analysis (**GitHub CodeQL** / SAST) on PRs.
+  - Pin third-party GitHub Actions to full commit SHAs (not mutable tags) and restrict `GITHUB_TOKEN` permissions (`contents: read` by default).
+  - Require **branch protection** on `main` (PR reviews + passing CI checks, no force-pushes) and **2FA** for maintainers.
+- **Binary Trust & Code Signing:** Document verification and signing in `CODE_SIGNING.md` and publish **SHA-256 checksums** alongside `.exe`, `.apk`, or `.dmg` release binaries.
 - **Defense in Depth:**
   - Validate and sanitize all untrusted inputs, file uploads, and path parameters on the server.
   - Use timing-safe comparisons (`crypto.timingSafeEqual`) for tokens/OTPs, rate-limiting/lockouts on sensitive endpoints, and least-privilege RBAC.
@@ -67,6 +73,7 @@
 
 ## 8. Git Workflow, CI/CD & Release Engineering
 - **Conventional Commits & Focused PRs:** Use structured commit messages (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`) and keep commits atomic and reviewable.
-- **Branch Protection & CI Automation:** Run lint, typecheck, tests, and build verification automatically via GitHub Actions on every push/PR to `main`.
-- **Semantic Versioning & Reproducible Releases:** Tag releases (`v1.0.0`, `v2.0.0`) and attach verified, ready-to-run artifacts (`.exe`, `.apk`, Docker images, checksums) directly to GitHub Releases.
+- **Branch Protection & CI Automation:** Enforce branch protection on `main` and run lint, typecheck, CodeQL/SAST, tests, and build verification automatically via GitHub Actions on every push/PR.
+- **Semantic Versioning & Reproducible Releases:** Tag releases (`v1.0.0`, `v2.0.0`) and attach verified, ready-to-run artifacts (`.exe`, `.apk`, Docker images, SHA-256 checksums) directly to GitHub Releases.
 - **Sync Check Before Shipping:** Ensure `README.md`, screenshots, website links, `CHANGELOG.md`, and Release binaries all match the exact shipped version.
+
