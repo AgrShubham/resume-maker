@@ -23,7 +23,10 @@
         "Software Engineering"
       ],
       "honors": [
-        "2nd Position (Runner-up) — Udaan 2024 CSI Project Exhibition"
+        {
+          "title": "2nd Position (Runner-up) — Udaan 2024 CSI Project Exhibition",
+          "url": "https://drive.google.com/file/d/1cZ3wzqKVKBZ4E6DQ4UGW1C-OBbarSnfJ/view?usp=sharing"
+        }
       ]
     }
   ],

@@ -73,3 +73,4 @@ Derived from `DESIGN_PRINCIPLES.md` (Section 7) and release workflow:
    - **Persistence Check:** Verify settings and custom layouts survive app restarts.
    - **Build & Type Check:** Run `npx tsc --noEmit` (mobile), `py_compile` / `pyinstaller` (server), and `./gradlew.bat assembleRelease` (Android).
    - **Visual & Asset Sync Check:** Inspect real rendered screens and keep `README.md`, `assets/store_screenshots/`, website assets, and GitHub Releases synchronized.
+

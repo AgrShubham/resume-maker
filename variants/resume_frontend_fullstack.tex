@@ -88,11 +88,11 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Frontend}{: React 19, TypeScript, Next.js, React Native, Tailwind CSS, Vite, HTML5 Canvas, Web Audio API} \\
+     \textbf{Frontend}{: React 19, Next.js 14, TypeScript, React Native (Expo), Tailwind CSS v4, Vite 6, HTML5 Canvas, Web Audio API} \\
      \textbf{Languages}{: TypeScript, JavaScript (ES6+), Python, Java, C, SQL} \\
-     \textbf{Backend \& APIs}{: Node.js, Express, RESTful APIs, WebSockets (Socket.IO), Flask, Supabase} \\
-     \textbf{Databases \& Cloud}{: PostgreSQL, MongoDB, MySQL, AWS (EC2, S3, IAM, VPC)} \\
-     \textbf{Developer Tools}{: Git, GitHub, Chrome DevTools, Postman, Android Studio, VS Code, Linux}
+     \textbf{Backend \& APIs}{: Node.js, Express, Prisma ORM, RESTful APIs, SSE, WebSockets (Socket.IO), Flask, Zod} \\
+     \textbf{Databases \& Cloud}{: PostgreSQL, SQLite WAL, MongoDB, AWS (EC2, S3, IAM, VPC), Docker} \\
+     \textbf{Testing \& Tools}{: Vitest, Jest, Git, GitHub, Postman, Android Studio, Linux}
     }}
  \end{itemize}
 
@@ -112,35 +112,34 @@
 \section{Featured Web \& Full-Stack Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{Shree Mewa -- Commercial Boutique \& Gifting E-Commerce Store} $|$ \emph{React 19, TypeScript 5.8, Tailwind CSS v4, Vite 6, Web Share API}}{Sep 2026 -- Present}
+          {\textbf{KioskDrop Enterprise -- Smart-Locker ITAM, FinOps \& Mobile Platform} $|$ \emph{Next.js 14, Expo SDK 58, TypeScript, Prisma, SSE}}{Oct 2026 -- Nov 2026}
+          \resumeItemListStart
+            \resumeItem{Eliminated race-condition locker double-bookings by engineering conditional atomic Prisma reservations (\texttt{updateMany} with \texttt{count === 1}), verified under a 20-worker parallel concurrency test.}
+            \resumeItem{Secured hardware and audit workflows with salted HMAC-SHA256 PINs (\texttt{crypto.timingSafeEqual}), BadUSB quarantine (HTTP 409), SHA-256 hash-chained \texttt{CustodyLog}, and an integer-paise Indian Customs Duty Engine (44.40\%).}
+            \resumeItem{Synchronized 12-bay telemetry across Next.js 14 dashboards and an Expo Android client (\texttt{react-native-sse} + Zod + \texttt{SecureStore}), backed by 39/39 Vitest and 24/24 Jest tests.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Shree Mewa -- Commercial Boutique \& Gifting E-Commerce Store} $|$ \emph{React 19, TypeScript 5.8, Tailwind CSS v4, Vite 6}}{Sep 2026 -- Present}
           \resumeItemListStart
             \resumeItem{Engineered and deployed a bespoke digital showroom for a premier dry fruits boutique, catering to corporate and luxury wedding gifting clients.}
-            \resumeItem{Eliminated cart abandonment on high-ticket custom hampers (\rupee 25,000+) by architecting an automated WhatsApp concierge checkout funnel dynamically encoding custom configurations into deep-links.}
-            \resumeItem{Built a client-side digital lookbook print engine with dedicated CSS \texttt{@media print} stylesheets and Web Share API, enabling instant generation of offline procurement PDF catalogs.}
-            \resumeItem{Implemented Schema.org \texttt{LocalBusiness} JSON-LD structured data with geo-coordinates, accelerating local search engine indexing.}
+            \resumeItem{Eliminated cart abandonment on high-ticket custom hampers (Rs. 25,000+) by architecting an automated WhatsApp concierge checkout funnel dynamically encoding custom configurations into deep-links.}
+            \resumeItem{Built a client-side digital lookbook print engine (\texttt{@media print}), \texttt{React.lazy} splitting, and Schema.org \texttt{LocalBusiness} JSON-LD SEO.}
           \resumeItemListEnd
 
       \resumeProjectHeading
-          {\textbf{Remote Trackpad \& Gamepad Pro -- Turn Smartphone into PC Trackpad \& Gamepad} $|$ \emph{React Native, TypeScript, Python 3.11, UDP Sockets, Win32 SendInput}}{Sep 2026 -- Present}
+          {\textbf{Remote Trackpad \& Gamepad Pro -- Turn Smartphone into PC Trackpad \& Gamepad} $|$ \emph{React Native, TypeScript, Python 3.11, UDP, Win32}}{Sep 2026 -- Present}
           \resumeItemListStart
-            \resumeItem{Engineered a cross-platform wireless peripheral app turning Android devices into a glass trackpad, console gamepad, and mechanical keyboard.}
+            \resumeItem{Engineered a cross-platform wireless peripheral app turning Android devices into a matte monochrome trackpad, 3-mode gamepad (Arc/Xbox/PS), and Gboard-ergonomic keyboard for Windows 10/11 and Android TV.}
             \resumeItem{Implemented a low-latency \textbf{UDP motion streaming pipeline over Port 5002} injecting inputs directly into Win32 \texttt{user32.dll} APIs with \textbf{$<$1ms latency}.}
-            \resumeItem{Designed configurable UI layouts with real-time deadband tuning (5\%--30\%), sensitivity controls (0.5x--2.5x), and haptic feedback modulation.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{Remote Trackpad Web -- Turn Smartphone Browser into PC Mouse} $|$ \emph{Python, Flask, Socket.IO, JavaScript (ES6+), Web Audio API, Pynput}}{Nov 2025 -- Sep 2026}
-          \resumeItemListStart
-            \resumeItem{Created a zero-installation mobile browser input server allowing local Wi-Fi phones to control desktop cursor movement without downloading apps.}
-            \resumeItem{Synthesized physical mechanical keystroke acoustics using the \textbf{Web Audio API} (1750Hz snap + 220Hz clack), overcoming iOS Safari vibration restrictions.}
-            \resumeItem{Synchronized touch events using \texttt{requestAnimationFrame} batching, cutting WebSocket bandwidth by 40\% while preserving 60fps responsiveness.}
+            \resumeItem{Added real-time \texttt{MediaProjection} screen mirroring (540p--1080p), CameraX 16:9 Virtual Webcam (\texttt{pyvirtualcam}), and a non-reflowing Move/Resize HUD (0.65x--1.50x).}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
 \section{Achievements \& Certifications}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{2nd Position (Runner-up)}{: Udaan 2024 CSI (Computer Society of India) National Project Exhibition} \\
+     \textbf{2nd Position (Runner-up)}{: Udaan 2024 CSI (Computer Society of India) National Project Exhibition (\href{https://drive.google.com/file/d/1cZ3wzqKVKBZ4E6DQ4UGW1C-OBbarSnfJ/view?usp=sharing}{Certificate})} \\
      \textbf{AWS Academy Graduate -- Cloud Foundations}{ (\href{https://www.credly.com/go/1mNIxVxM}{Certificate})} \\
      \textbf{AWS Academy Graduate -- Machine Learning Foundations}{ (\href{https://www.credly.com/go/olUPF91W}{Certificate})} \\
      \textbf{React.js Essential Training}{ -- LinkedIn Learning (\href{https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c}{Certificate})}

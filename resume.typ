@@ -142,7 +142,7 @@
 
 == Honors & Certifications
 
-- *2nd Position (Runner-up)*: Udaan 2024 CSI (Computer Society of India) National Project Exhibition
+- *2nd Position (Runner-up)*: Udaan 2024 CSI (Computer Society of India) National Project Exhibition (#link("https://drive.google.com/file/d/1cZ3wzqKVKBZ4E6DQ4UGW1C-OBbarSnfJ/view?usp=sharing")[Certificate])
 - *React.js Essential Training* — LinkedIn Learning (#link("https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c")[Certificate])
 - *AWS Academy Graduate — Cloud Foundations* (#link("https://www.credly.com/go/1mNIxVxM")[Certificate])
 - *AWS Academy Graduate — Machine Learning Foundations* (#link("https://www.credly.com/go/olUPF91W")[Certificate])

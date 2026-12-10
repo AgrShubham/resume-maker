@@ -23,7 +23,7 @@
   - Software Engineering & Agile Methodologies
 
 ## Honors & Awards
-- 🏆 **2nd Position (Runner-up) — Udaan 2024 CSI Project Exhibition:**
+- 🏆 **2nd Position (Runner-up) — Udaan 2024 CSI Project Exhibition:** ([Certificate](https://drive.google.com/file/d/1cZ3wzqKVKBZ4E6DQ4UGW1C-OBbarSnfJ/view?usp=sharing))
   - National project competition evaluated by industry judges and Computer Society of India professors. Awarded for engineering excellence in native and networked systems.
 
 ## Professional Certifications (Verified on Credly)
@@ -38,4 +38,5 @@
 3. **React.js Essential Training (LinkedIn Learning)**
    - **Issued:** April 26, 2023
    - **Credential ID:** `Adr69Q9vQcdM1iv-WezQ_t6Jqg4c`
+   - **Certificate:** https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c
    - **Key Competencies:** React component lifecycle, virtual DOM diffing, modern Hooks (`useState`, `useEffect`, `useMemo`, `useCallback`).

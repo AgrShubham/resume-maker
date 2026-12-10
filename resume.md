@@ -60,7 +60,7 @@ Indore, India | +91 8825388041 | [shubhamagrawal.code@gmail.com](mailto:shubhama
 
 ## ACHIEVEMENTS & CERTIFICATIONS
 
-- 🏆 **2nd Position Winner:** Udaan 2024 CSI (Computer Society of India) National Project Exhibition.
+- 🏆 **2nd Position Winner:** Udaan 2024 CSI (Computer Society of India) National Project Exhibition ([Certificate](https://drive.google.com/file/d/1cZ3wzqKVKBZ4E6DQ4UGW1C-OBbarSnfJ/view?usp=sharing))
 - 📜 **AWS Academy Graduate — Cloud Foundations** ([Certificate](https://www.credly.com/go/1mNIxVxM))
 - 📜 **AWS Academy Graduate — Machine Learning Foundations** ([Certificate](https://www.credly.com/go/olUPF91W))
 - 📜 **React.js Essential Training** — LinkedIn Learning ([Certificate](https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c))

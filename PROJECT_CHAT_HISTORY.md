@@ -9,7 +9,7 @@
 **Candidate:** Shubham Agrawal (B.Tech Computer Science & Engineering, 2021–2025, IPS Academy, Indore)  
 **Target Roles:** Software Development Engineer (SDE-1), Systems Engineer, Frontend Engineer (React 19), Full-Stack Engineer  
 **Core Technologies:** Typst • LaTeX • React 19 • Next.js 14 • React Native / Expo • TypeScript 5.8 • Vite 6 • Tailwind CSS v4 • Node.js • Python 3 • PostgreSQL • Prisma ORM • Win32 `user32.dll` SendInput • UDP Sockets (Port 5002) • WebSockets / SSE • Docker • AWS  
-**Document Generated:** October 14, 2026 *(Last Updated: December 5, 2026)*  
+**Document Generated:** October 14, 2026 *(Last Updated: December 10, 2026)*  
 
 ---
 
@@ -53,6 +53,7 @@
 36. [Turn 36: Remote Trackpad Pro OSS Governance, Templates & CI Rollout](#turn-36-remote-trackpad-pro-oss-governance-templates--ci-rollout)
 37. [Turn 37: Master Resume v2.0.0 Sync & Multi-Repo Push](#turn-37-master-resume-v200-sync--multi-repo-push)
 38. [Turn 38: Streamlined Certifications & Verified Links Across All Resumes](#turn-38-streamlined-certifications--verified-links-across-all-resumes)
+39. [Turn 39: Role Variants Sync, Udaan 2024 Link & OpenSSF Polish](#turn-39-role-variants-sync-udaan-2024-link--openssf-polish)
 
 ---
 
@@ -1603,6 +1604,21 @@ Add verified certificate links to Achievements & Certifications, remove redundan
 
 #### 💡 Engineering Decisions & Deliverables
 - Added verified Credly (`1mNIxVxM`, `olUPF91W`) and LinkedIn Learning (`Adr69Q9vQcdM1iv-WezQ_t6Jqg4c`, retrieved from `AgrShubham/shubham-agrawal-portfolio`) certificate links across all `.md`, `.tex`, `.typ`, and `.json` resume files, removing redundant sub-topic descriptions and raw ID text.
+
+---
+
+### <a id="turn-39-role-variants-sync-udaan-2024-link--openssf-polish"></a>Turn 39: Role Variants Sync, Udaan 2024 Link & OpenSSF Polish
+
+**Timestamp:** `2026-12-10T13:56:53+05:30`  
+
+#### 👤 User Request
+Add the **Udaan 2024 CSI** certificate link (`https://drive.google.com/file/d/1cZ3wzqKVKBZ4E6DQ4UGW1C-OBbarSnfJ/view?usp=sharing`), sync role-specific resume variants (`resume_frontend_fullstack`, `resume_sde_systems`), verify `Remote-trackpad-app` CI, and complete OpenSSF Scorecard polish.
+
+#### 🛠️ Key Tool Operations & Artifacts
+- **Role Variants Synced (`Shubham-Resume`):** Updated `variants/resume_frontend_fullstack.{md,tex}` and `variants/resume_sde_systems.{md,tex}` with **KioskDrop Enterprise**, **MiniLedger**, and **Remote Trackpad Pro v2.0.0** (`MediaProjection`, `16:9` `pyvirtualcam`, Gboard keyboard, matte monochrome HUD).
+- **Udaan 2024 Certificate Linked Across All 16 Files:** Added the Drive link across `resume.{md,tex,typ}`, `resume_data.json`, `context/candidate_profile.md`, `outreach/github_profile_readme.md`, and all 10 `variants/*` files.
+- **OpenSSF Polish (`AgrShubham/Remote-trackpad-app`):** Verified `CI` run `47547609491` passed (`Mobile TypeScript Check` & `Server Python Syntax Check`), and added `SUPPORT.md`, `CODE_SIGNING.md`, and SHA-pinned `.github/workflows/codeql.yml`.
+- **Synced All 3 GitHub Repos:** Pushed updates to `AgrShubham/Remote-trackpad-app`, `AgrShubham/AgrShubham`, and `AgrShubham/resume-maker`.
 
 ---
 
