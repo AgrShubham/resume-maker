@@ -1622,6 +1622,24 @@ Add the **Udaan 2024 CSI** certificate link (`https://drive.google.com/file/d/1c
 
 ---
 
+### <a id="turn-40-workspace-cleanup-typst-role-variants--doc-sync"></a>Turn 40: Workspace Cleanup, Typst Role Variants & Doc Sync
+
+**Timestamp:** `2026-12-31T00:32:00+05:30`  
+
+#### 👤 User Request
+Analyze the workspace and clean up the identified minor gaps.
+
+#### 🛠️ Key Tool Operations & Artifacts
+- **Files Created:** `variants/resume_sde_systems.typ`, `variants/resume_frontend_fullstack.typ`
+- **Files Updated:** `README.md`, `AGENTS.md`, `GEMINI.md`, `PROJECT_CHAT_HISTORY.md`
+
+#### 💡 Engineering Decisions & Deliverables
+- Added Typst versions for both role-based variants (`resume_sde_systems.typ` and `resume_frontend_fullstack.typ`) matching `resume.typ`'s `@preview/ats-friendly-resume:0.1.1` layout and synced content from their `.md` sources with project dates/URLs from `resume_data.json`.
+- Updated `README.md`, `AGENTS.md`, and `GEMINI.md` directory trees to reflect `resume.typ`, `PROJECT_CHAT_HISTORY.md`, company-specific variants (`heizen_ase`, `kalkani_reactjs`), ATS audits, engineering-principles docs, and outreach assets.
+- Flagged two external blockers: no local `typst`/`pdflatex` compiler is installed to generate current PDFs, and `Learning Git and GitHub` in `resume_data.json` still lacks a verified URL and date (not fabricated).
+
+---
+
 ## 📦 Final Deliverables Inventory
 
 
@@ -1638,4 +1656,4 @@ Add the **Udaan 2024 CSI** certificate link (`https://drive.google.com/file/d/1c
 | **LinkedIn Visual Suite** | `outreach/linkedin_banner.svg` | Handcrafted modern developer banner with syntax-highlighted UDP card |
 | **LinkedIn Live Plan** | `outreach/linkedin_coverpage_plan.md` | Design specifications, safe zones, and palette documentation |
 | **Profile README** | `outreach/github_profile_readme.md` | Compacted visual developer profile featuring KioskDrop, MiniLedger, Remote Trackpad (Native/Web), Shree Mewa, and `200 OK` stats |
-| **Chat History Archive** | `PROJECT_CHAT_HISTORY.md` | Full turn-by-turn engineering decision log and transcript record (Turns 01–32) |
+| **Chat History Archive** | `PROJECT_CHAT_HISTORY.md` | Full turn-by-turn engineering decision log and transcript record (Turns 01–40) |

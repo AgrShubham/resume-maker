@@ -68,22 +68,37 @@ When generating or tailoring resumes for Shubham, emphasize his unique competiti
 ```
 d:/PROJECTS/Shubham-Resume/
 ├── AGENTS.md                          # Master Antigravity instructions
-├── GEMINI.md                          # Compatibility link to instructions
+├── GEMINI.md                          # Mirror of AGENTS.md instructions
 ├── README.md                          # Project documentation & usage
 ├── resume.tex                         # Master LaTeX resume (Jake's Resume / Overleaf standard)
+├── resume.typ                         # Master Typst resume (ats-friendly-resume)
 ├── resume.md                          # Master Markdown ATS-formatted resume
 ├── resume_data.json                   # Machine-readable single source of truth
+├── PROJECT_CHAT_HISTORY.md            # Persistent turn-by-turn engineering & decision log
 ├── reference_v1_resume.pdf            # Historical baseline PDF
 ├── context/
 │   ├── candidate_profile.md           # Full biographical & credential data
-│   ├── projects_deep_dive.md          # Architectural dossiers for all projects
-│   └── interview_prep_cheatsheet.md   # STAR stories & technical Q&A
+│   ├── projects_deep_dive.md          # Architectural dossiers for all 5 featured projects
+│   ├── interview_prep_cheatsheet.md   # STAR stories & technical Q&A
+│   ├── universal_introduction.md      # Spoken/written self-introduction templates
+│   ├── enterprise_github_repo_principles.md
+│   ├── remote_trackpad_engineering_principles.md
+│   ├── ats_audit_heizen_ase.md        # ATS audit for Heizen ASE role
+│   └── ats_audit_kalkani_systems.md   # ATS audit for Kalkani Systems role
 ├── variants/
-│   ├── resume_sde_systems.tex         # Tailored for SDE, Systems, Backend roles
-│   ├── resume_sde_systems.md
-│   ├── resume_frontend_fullstack.tex  # Tailored for Frontend, React 19, Full-stack
-│   └── resume_frontend_fullstack.md
+│   ├── resume_sde_systems.{md,tex,typ}        # SDE, Systems, Backend roles
+│   ├── resume_frontend_fullstack.{md,tex,typ} # Frontend, React 19, Full-stack roles
+│   ├── resume_heizen_ase.{md,tex,typ}         # Tailored for Heizen ASE
+│   └── resume_kalkani_reactjs.{md,tex,typ}    # Tailored for Kalkani Jr. ReactJS
 └── outreach/
+    ├── github_profile_readme.md       # Flagship GitHub profile README
     ├── referral_templates.md          # High-conversion referral requests
-    └── cold_email_founders.md         # Cold pitches for startup founders & EMs
+    ├── cold_email_founders.md         # Cold pitches for startup founders & EMs
+    ├── heizen_application_pitch.md
+    ├── kalkani_systems_application_pitch.md
+    ├── pawzz_foundation_product_development_internship.md
+    ├── linkedin_coverpage_plan.md     # LinkedIn banner specs & palette
+    ├── linkedin_banner.svg
+    ├── generate_linkedin_banner.html
+    └── assets/linkedin_banner_bg.jpg
 ```

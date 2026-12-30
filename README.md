@@ -9,12 +9,14 @@ Welcome to your dedicated **Antigravity Resume & Career Workspace**. This reposi
 | File / Folder | Purpose |
 |---|---|
 | [`resume.tex`](./resume.tex) | **Master LaTeX Resume** built on the industry-standard **Jake's Resume** template (100/100 ATS Score). Open in [Overleaf](https://www.overleaf.com) to compile to PDF with 1 click. |
+| [`resume.typ`](./resume.typ) | **Master Typst Resume** using `@preview/ats-friendly-resume:0.1.1` for fast, pixel-perfect 1-page PDF compilation. |
 | [`resume.md`](./resume.md) | **Master Markdown Resume** formatted for easy copy-pasting into job portals, LinkedIn applications, or Notion. |
 | [`resume_data.json`](./resume_data.json) | Structured single source of truth data contract containing all canonical facts, dates, links, and achievements. |
+| [`PROJECT_CHAT_HISTORY.md`](./PROJECT_CHAT_HISTORY.md) | Persistent turn-by-turn engineering log and decision archive. |
 | [`reference_v1_resume.pdf`](./reference_v1_resume.pdf) | Historical baseline PDF for side-by-side comparison. |
-| [`context/`](./context/) | Deep technical dossiers covering your candidate bio, in-depth project architectures, and interview STAR cheat sheets. |
-| [`variants/`](./variants/) | Role-specific tailored resumes for **SDE / Systems** vs **Frontend / Full-Stack** roles. |
-| [`outreach/`](./outreach/) | Cold outreach and referral request scripts for LinkedIn messages and emails to tech leads/founders. |
+| [`context/`](./context/) | Candidate profile, 5-project architectural deep dives, engineering-principles docs, universal intro, interview STAR cheat sheet, and ATS audits (Heizen, Kalkani). |
+| [`variants/`](./variants/) | Role-specific (`resume_sde_systems`, `resume_frontend_fullstack`) and company-specific (`resume_heizen_ase`, `resume_kalkani_reactjs`) resumes in `.md`, `.tex`, and `.typ`. |
+| [`outreach/`](./outreach/) | GitHub profile README, cold outreach/referral templates, targeted pitches (Heizen, Kalkani, Pawzz Foundation), and LinkedIn banner assets. |
 
 ---
 
